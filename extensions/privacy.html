@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy: SnipIt, BPM Finder and Focus Lock</title>
+<meta name="description" content="What our three browser extensions read, what they send, and what they keep.">
+<style>
+  :root { color-scheme: light dark; --ink: light-dark(#1b211e, #e9efeb); --soft: light-dark(#55605a, #a9b5ae); --paper: light-dark(#fcfdfc, #141816); --line: light-dark(#1b211e1f, #e9efeb26); }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--paper); color: var(--ink); font: 17px/1.55 system-ui, sans-serif; padding: 56px 24px 96px; }
+  main { max-width: 660px; margin: 0 auto; }
+  h1 { font-size: 34px; line-height: 1.15; letter-spacing: -.015em; text-wrap: balance; }
+  h2 { font-size: 24px; line-height: 1.25; margin: 56px 0 4px; padding-top: 28px; border-top: 1px solid var(--line); scroll-margin-top: 24px; }
+  h3 { font-size: 17px; margin: 24px 0 4px; }
+  p, ul { margin-top: 10px; text-wrap: pretty; } ul { padding-left: 1.2em; } li { margin-top: 6px; }
+  .soft { color: var(--soft); } nav { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 20px; }
+  a { color: inherit; text-underline-offset: 3px; } a:focus-visible { outline: 2px solid; outline-offset: 3px; border-radius: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>What our extensions read, send and keep</h1>
+  <p class="soft">SnipIt, BPM Finder and Focus Lock. Last changed December 29, 2026.</p>
+  <p>We don’t sell data, show ads or track you around the web. None of the three has analytics in it. Here is everything each one does with your information.</p>
+  <nav aria-label="On this page"><a href="#snipit">SnipIt</a><a href="#bpm-finder">BPM Finder</a><a href="#focus-lock">Focus Lock</a><a href="#paying">Paying</a><a href="#contact">Contact</a></nav>
+
+  <h2 id="snipit">SnipIt</h2>
+  <h3>What it reads</h3>
+  <p>While the SnipIt panel is open, it reads the text of the page in front of you so it can show how long it is. That happens on your computer. With the panel closed, it reads nothing.</p>
+  <h3>What it sends, and when</h3>
+  <p>When you press Snip, ask a question, go deeper on a point or start a quiz, SnipIt sends the title and text of that page, video or file, plus your question, to our server at aiprovider.org. The server passes it to an AI model, on a host set to keep nothing, and hands the answer back. We don’t send the page’s address. We don’t log or store the text or the answer.</p>
+  <p>Please don’t snip anything you aren’t allowed to share, like a confidential work file.</p>
+  <h3>What it keeps</h3>
+  <p>Your clippings are saved on your computer only. Your language and length settings sync through your own Chrome account. Remove the extension and the clippings go with it, so export them first if you want them.</p>
+
+  <h2 id="bpm-finder">BPM Finder</h2>
+  <h3>Listening to a tab</h3>
+  <p>When you press Listen, the sound of that one tab is measured on your computer and thrown away. Nothing is recorded and no sound leaves your computer.</p>
+  <h3>Looking up songs</h3>
+  <p>Song names you type go to Deezer’s public music catalogue, which also supplies the 30-second clips and cover pictures. Like any website, Deezer sees your internet address. <a href="https://www.deezer.com/legal/personal-datas">Deezer’s privacy policy</a> covers what they do with it.</p>
+  <h3>AI picks</h3>
+  <p>When you ask for matching songs or build a set, the song’s name and tempo, the shape of your set and what you typed about the style go to our server at aiprovider.org and on to an AI model, on a host set to keep nothing. We don’t log or store them.</p>
+  <h3>What it keeps</h3>
+  <p>Your sets, your last five songs and tempos it has already looked up stay on your computer.</p>
+
+  <h2 id="focus-lock">Focus Lock</h2>
+  <p>Focus Lock looks at the address of the tab in front of you to decide whether that time counts as work and whether the site is on your locked list. This happens on your computer and the addresses are never sent anywhere.</p>
+  <p>It saves your lists, your goal and how many minutes you worked each day, on your computer only. It uses no AI. The one thing it contacts is ExtensionPay, to check whether you have Pro.</p>
+
+  <h2 id="paying">Paying, and counting free use</h2>
+  <p>Payments run through <a href="https://extensionpay.com">ExtensionPay</a> and Stripe. They handle your card and email address. We can see that an account paid, and the email used, but never the card.</p>
+  <p>ExtensionPay gives each install a random ID. SnipIt and BPM Finder send that ID with each AI request so our server can check whether you have Pro and count free use. We store a scrambled copy of the ID with a number beside it, and delete it within a few days of the month ending. For free use we also store a scrambled copy of your internet address with a daily count, and delete it within about three days. We can’t turn either one back into the original.</p>
+
+  <h2 id="contact">Contact</h2>
+  <p>Questions, or want something deleted? Write to <a href="mailto:zackfairsldrfrst@gmail.com">zackfairsldrfrst@gmail.com</a>.</p>
+</main>
+</body>
+</html>
